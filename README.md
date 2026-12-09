@@ -76,6 +76,7 @@ strategic-planner-ai/
 - [Architecture](docs/architecture.md)
 - [Five planning skills](docs/skills.md)
 - [Validation and current limitations](docs/validation.md)
+- [Read-only Notion integration audit](docs/notion-audit.md)
 
 ## Current limitations and next steps
 
