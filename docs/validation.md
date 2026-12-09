@@ -23,10 +23,21 @@ A separate Notion case study has been created for the DIO educational submission
 - Weekly capacity assumption: **4 hours**.
 - Budget assumption: **zero**.
 - Eight linked tasks with **16.5 estimated hours** in total.
+- Eleven linked routine sessions.
+- Eight linked obstacles.
+- Two demonstration review records.
 - Objective view: **1 of 8 tasks complete (12.5%)**, 1 in progress, and 6 not started.
 - Actual hours displayed: **0**; estimated remaining hours: **16.5**.
 
 All of these are demonstration data. They do not establish that a workshop occurred or that any participant attended.
+
+## Evaluator-facing page
+
+A dedicated page was created in Notion: [DIO | Área de avaliação — Strategic Planner AI](https://app.notion.com/p/43162ee4140c81288584eb9b8b4fd291).
+
+It contains five filtered linked database views. Their verified active row counts are 1 objective, 8 tasks, 11 routine sessions, 8 obstacles, and 2 reviews. The filters isolate DEMO-OBJ-01 from the audiovisual automation records that remain in the original databases.
+
+The evaluator-facing page has **not yet been published**. Public access must be enabled manually in Notion using Share → Publish, then verified using the resulting published URL. The main Strategic Planner AI parent page must not be published for this purpose because it contains the original, unfiltered databases.
 
 ## Important qualification
 
@@ -37,7 +48,7 @@ The functional tests establish that the five skill workflows were reviewed and a
 - all changes are automatically synchronized;
 - the project is production-ready.
 
-A specific record-level inconsistency remains documented: DEMO-T01 is marked Concluído in the demonstration status, but its observation text still says “Não realizada.” This wording should be reconciled before treating the task record as fully consistent. The status is a simulated demonstration state, not evidence of real-world execution.
+DEMO-T01 is marked Concluído only as a simulated state in the educational scenario. Its related session DEMO-S01 remains Planejada and not executed; actual hours have not been recorded. This distinction is now stated in the task record and the evaluator-facing page.
 
 ## Remaining verification
 
@@ -45,7 +56,10 @@ A specific record-level inconsistency remains documented: DEMO-T01 is marked Con
 - [x] Record the five HAB skill-level scenario approvals.
 - [x] Reconcile the DEMO-R03 description with the objective's target of eight participants.
 - [x] Confirm the objective view displays 12.5% progress, one completed action, and seven pending actions.
-- [ ] Reconcile the contradictory wording in DEMO-T01's task-level observation/content.
+- [x] Clarify the simulated completion state of DEMO-T01 and the planned status of DEMO-S01.
+- [x] Create an evaluator-facing page with filtered views for all five data areas.
+- [x] Query and verify the five filtered views.
+- [ ] Publish the evaluator-facing page and verify its public URL.
 - [ ] Complete formula-by-formula and relation-direction validation.
 - [ ] Complete an end-to-end integration test with clearly labeled demonstration data.
 - [ ] Capture and review final screenshots for the educational submission.
