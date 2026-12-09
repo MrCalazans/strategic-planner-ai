@@ -26,8 +26,8 @@ The DIO dataset is presented through a dedicated evaluator-facing page. Five lin
 | Budget assumption | Zero |
 | Linked tasks | 8 |
 | Estimated total effort | 16.5 hours |
-| Actual hours recorded in objective | 0 |
-| Estimated remaining effort | 16.5 hours |
+| Actual hours recorded in objective | Blank / not reported |
+| Estimated remaining effort | Blank in the objective screenshot reviewed; do not infer a calculated value |
 | Progress by task count | 12.5% |
 | Completed task count | 1 |
 | Pending task count | 7 |
@@ -70,7 +70,7 @@ The five independent DEMO views were queried after creation. Verified active-row
 
 The filtered linked database blocks are separate instances on the evaluator page; each was queried and confirmed to contain only its corresponding filtered view. This avoids placing unfiltered parent database views on the evaluator page.
 
-**Publication URLs supplied and parent-page access verified by user:** the user provided custom-domain URLs for both the evaluator-facing page ([DIO | Área de avaliação — Strategic Planner AI](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291)) and the [Habilidades de IA library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516). The user confirmed that both parent-page URLs open in a logged-out/private browser window. This confirms anonymous access to the two parent pages only. Access to each of the five HAB subpages and five embedded DEMO database views still needs separate verification from that anonymous session. Do not publish the main Strategic Planner AI parent page: its original databases also contain audiovisual automation records.
+**Publication URLs supplied and parent-page access verified by user:** the user provided custom-domain URLs for both the evaluator-facing page ([DIO | Área de avaliação — Strategic Planner AI](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291)) and the [Habilidades de IA library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516). The user confirmed that both parent-page URLs open in a logged-out/private browser window. The user subsequently supplied a screenshot showing HAB-01 itself opening in that anonymous session. Thus, anonymous access to both parent pages and HAB-01 is user-verified. Access to HAB-02 through HAB-05 and the five embedded DEMO database views still needs separate verification from that anonymous session. Do not publish the main Strategic Planner AI parent page: its original databases also contain audiovisual automation records.
 
 ## Other data areas
 
@@ -96,7 +96,7 @@ The risk DEMO-R03 is aligned with the objective's target of eight participants. 
 - The demonstration records use the DEMO- prefix.
 - The evaluator-facing page uses clearly labeled historical views and separate DEMO databases.
 - The audiovisual automation project remains separate and its records were not modified.
-- The user confirmed anonymous access to the evaluator-facing page and the AI Skills library parent page. Anonymous access to each linked HAB subpage and each embedded DEMO database view remains to be confirmed individually.
+- The user confirmed anonymous access to the evaluator-facing page and the AI Skills library parent page. HAB-01 is also user-verified in an anonymous session. HAB-02 through HAB-05 and each embedded DEMO database view remain to be confirmed individually.
 - No credentials or real participant personal data should be published.
 
 ## Audit conclusion
@@ -110,6 +110,7 @@ The risk DEMO-R03 is aligned with the objective's target of eight participants. 
 **Native formulas/rollups in independent DEMO schemas:** absent at this audit snapshot; numerical indicators are stored values.  
 **Historical LEGADO views:** retained and explicitly labeled not for evaluation.  
 **Public Notion parent-page access:** confirmed by user in a logged-out/private browser.  
-**Public access to HAB subpages and embedded DEMO database views:** pending individual anonymous-session verification.  
+**Public access to HAB-01:** confirmed by user screenshot in anonymous session.  
+**Public access to HAB-02 through HAB-05 and embedded DEMO database views:** pending individual anonymous-session verification.  
 **Full end-to-end automated integration validation:** not claimed.  
 **Audiovisual project separation:** preserved.
