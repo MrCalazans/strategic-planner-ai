@@ -12,7 +12,7 @@ The active data sources contain two distinct workstreams:
 1. The user's audiovisual automation project.
 2. The separate DIO educational demonstration dataset, **DEMO-OBJ-01**.
 
-The DIO dataset is now presented through a dedicated evaluator-facing page. Five linked database views were created and individually queried to verify that each returns only the demonstration records.
+The DIO dataset is presented through a dedicated evaluator-facing page. Five linked legacy views were retained as clearly labeled historical references, and five separate DEMO databases were created. The five independent DEMO views were queried and verified to contain only demonstration records.
 
 ## Demonstration objective
 
@@ -26,7 +26,7 @@ The DIO dataset is now presented through a dedicated evaluator-facing page. Five
 | Budget assumption | Zero |
 | Linked tasks | 8 |
 | Estimated total effort | 16.5 hours |
-| Actual hours recorded | 0 |
+| Actual hours recorded in objective | 0 |
 | Estimated remaining effort | 16.5 hours |
 | Progress by task count | 12.5% |
 | Completed task count | 1 |
@@ -56,52 +56,59 @@ A dedicated page was created:
 
 [DIO | Área de avaliação — Strategic Planner AI](https://app.notion.com/p/43162ee4140c81288584eb9b8b4fd291)
 
-It contains five linked database views. Each view was queried after creation; the verified active-row counts are:
+It contains five linked legacy views, clearly named **LEGADO — não usar para avaliação**, and five separate independent DEMO databases. The legacy views are retained as historical references with DEMO filters; the evaluator is instructed to use only the independent DEMO databases.
+
+The five independent DEMO views were queried after creation. Verified active-row counts:
 
 | View | Filter scope | Verified rows |
 | --- | --- | ---: |
 | 01 — Objetivo DEMO-OBJ-01 | Objective title contains DEMO-OBJ-01 | 1 |
-| 02 — Plano de ação DEMO | Tasks related to DEMO-OBJ-01 | 8 |
-| 03 — Rotina DEMO | Sessions related to the eight DEMO tasks | 11 |
-| 04 — Obstáculos DEMO | Risks affecting the eight DEMO tasks | 8 |
-| 05 — Acompanhamento DEMO | Review title contains DEMO-REV | 2 |
+| 02 — Plano de ação DEMO | Demonstration tasks | 8 |
+| 03 — Rotina DEMO | Demonstration sessions | 11 |
+| 04 — Obstáculos DEMO | Demonstration risks | 8 |
+| 05 — Acompanhamento DEMO | Demonstration reviews | 2 |
 
-The filtered linked database blocks are separate instances on the evaluator page; each was fetched and confirmed to contain only its corresponding filtered view. This avoids placing the unfiltered parent database views on the evaluator page.
+The filtered linked database blocks are separate instances on the evaluator page; each was queried and confirmed to contain only its corresponding filtered view. This avoids placing unfiltered parent database views on the evaluator page.
 
-**Publication is not yet complete.** The Notion connector used for this audit does not expose a publish/share permission action. The user must publish the evaluator-facing page through Notion's Share → Publish interface and verify the resulting public URL. Do not publish the main Strategic Planner AI parent page: its five original databases also contain audiovisual automation records.
+**Publication is not yet complete.** The Notion connector used for this audit does not expose a publish/share permission action. The user must publish the evaluator-facing page through Notion's Share → Publish interface and verify the resulting public URL. The **Habilidades de IA** library must also be published, with its five HAB subpages available to evaluators. Do not publish the main Strategic Planner AI parent page: its original databases also contain audiovisual automation records.
 
 ## Other data areas
 
-- **Routine:** 11 sessions are linked to the eight demonstration tasks. Their statuses and hours remain hypothetical/planned unless individually evidenced.
-- **Obstacles:** eight demonstration risks are linked to the relevant tasks. DEMO-R01 through DEMO-R07 are the original approved set; DEMO-R08 is a complementary preventive risk concerning accidental exposure of personal data.
+- **Routine:** 11 sessions are linked to the eight demonstration tasks through textual logical IDs. Their statuses and hours remain hypothetical/planned unless individually evidenced.
+- **Obstacles:** eight demonstration risks identify affected tasks through textual logical IDs. DEMO-R01 through DEMO-R07 are the original approved set; DEMO-R08 is a complementary preventive risk concerning accidental exposure of personal data.
 - **Tracking:** DEMO-REV-01 is a completed simulated review; DEMO-REV-02 is a planned review. Neither is evidence of actual workshop execution.
 
 The risk DEMO-R03 is aligned with the objective's target of eight participants. Likelihood remains undetermined where supporting evidence is absent.
 
 ## Relations, formulas, and limits
 
-- The objective-to-task and task-to-objective relations were inspected for the eight demonstration tasks.
-- Task records include relations to the 11 routine sessions and relevant obstacle records.
-- The objective view displays 1 completed action, 7 pending actions, 16.5 estimated hours, 0 actual hours, 16.5 remaining hours, and 12.5% progress.
-- The five evaluator-facing views were queried after creation and returned 1, 8, 11, 8, and 2 rows respectively.
-- A complete formula-by-formula validation, exhaustive relation-direction test, and end-to-end automated integration test have not been established by this snapshot.
+- The five independent DEMO data-source schemas were inspected.
+- The independent DEMO schemas currently use ordinary text, number, select, date, and title properties. No native formula or rollup properties are present in these five DEMO schemas at this audit snapshot.
+- Numeric indicators in the DEMO records, including progress, task counts, and effort totals, are stored values; they should not be described as automatically calculated by the independent databases.
+- The objective view displays 1 completed action, 7 pending actions, 16.5 estimated hours, 0 actual hours, 16.5 remaining hours, and 12.5% progress. These values are recorded in the demonstration dataset.
+- The five evaluator-facing DEMO views were queried and returned 1, 8, 11, 8, and 2 rows respectively.
+- Task dependencies, session-to-task references, and obstacle-to-task references in the independent DEMO dataset are represented by logical IDs in text fields, not native Notion relations.
+- The historical LEGADO views retain their original relation, rollup, and formula architecture, but are labeled as not intended for evaluation.
+- No complete end-to-end automated integration test has been established by this snapshot.
 
 ## Privacy and separation
 
 - The demonstration records use the DEMO- prefix.
-- The evaluator-facing page uses filtered linked views rather than embedding the unfiltered database views.
+- The evaluator-facing page uses clearly labeled historical views and separate DEMO databases.
 - The audiovisual automation project remains separate and its records were not modified.
-- The evaluator-facing page is not yet published; no public accessibility is claimed.
+- The evaluator-facing page and the AI Skills library are not yet confirmed as publicly accessible.
 - No credentials or real participant personal data should be published.
 
 ## Audit conclusion
 
 **Separate demonstration dataset:** confirmed.  
-**Eight objective-linked tasks:** confirmed.  
-**Eleven linked routine sessions:** confirmed.  
-**Eight linked risks:** confirmed.  
+**Eight objective-linked demonstration tasks:** confirmed.  
+**Eleven demonstration routine sessions:** confirmed.  
+**Eight demonstration risks:** confirmed.  
 **Two demonstration review records:** confirmed.  
-**Filtered evaluator views:** created and queried successfully.  
+**Five independent DEMO databases and filtered views:** created and queried successfully.  
+**Native formulas/rollups in independent DEMO schemas:** absent at this audit snapshot; numerical indicators are stored values.  
+**Historical LEGADO views:** retained and explicitly labeled not for evaluation.  
 **Public Notion access:** pending manual publication and URL verification.  
-**Full formula and end-to-end integration validation:** not yet claimed.  
+**Full end-to-end automated integration validation:** not claimed.  
 **Audiovisual project separation:** preserved.
