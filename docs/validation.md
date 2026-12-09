@@ -37,7 +37,7 @@ A dedicated page was created in Notion: [DIO | Área de avaliação — Strategi
 
 It contains five historical LEGADO views, explicitly labeled not for evaluation, and five independent DEMO databases. The five independent views were queried and returned 1 objective, 8 tasks, 11 routine sessions, 8 obstacles, and 2 reviews. The filters isolate DEMO-OBJ-01 from the audiovisual automation records that remain in the original databases.
 
-The evaluator-facing page has **not yet been published**. Public access must be enabled manually in Notion using Share → Publish, then verified using the resulting published URL. The **Habilidades de IA** library must also be published, with the five HAB subpages available to evaluators. The main Strategic Planner AI parent page must not be published because its original databases contain audiovisual automation records.
+The user supplied custom-domain URLs for the evaluator-facing page ([DIO | Área de avaliação — Strategic Planner AI](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291)) and the [Habilidades de IA library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516). Both pages are readable through the connected Notion integration. Anonymous access remains **unverified**; test both URLs in a logged-out/private browser window and confirm access to the five HAB subpages and five independent DEMO databases. The main Strategic Planner AI parent page must not be published because its original databases contain audiovisual automation records.
 
 ## Data and calculation qualification
 
