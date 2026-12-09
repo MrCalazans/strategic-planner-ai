@@ -1,6 +1,6 @@
 # Evidências dos testes funcionais — CT-01 a CT-06
 
-Esta pasta recebe os arquivos originais de evidência dos seis conjuntos de testes funcionais.
+Esta pasta contém os arquivos originais de evidência dos seis conjuntos de testes funcionais, publicados no repositório.
 
 ## Estrutura esperada
 
@@ -11,10 +11,10 @@ Esta pasta recebe os arquivos originais de evidência dos seis conjuntos de test
 - `CT-05/` — 15 capturas
 - `CT-06/` — 6 capturas
 
-**Total previsto:** 41 capturas de tela.
+**Total publicado:** 41 capturas de tela.
 
 Preserve os nomes e formatos originais dos arquivos. Não substitua as evidências originais por imagens editadas ou recompactadas.
 
 O relatório consolidado e o inventário descritivo estão em [`docs/functional-test-evidence.md`](../../docs/functional-test-evidence.md).
 
-**Estado:** estrutura criada; arquivos binários ainda aguardam upload.
+**Estado:** concluído — 41 capturas publicadas nas seis pastas CT-01 a CT-06, acompanhadas do relatório PDF consolidado.
