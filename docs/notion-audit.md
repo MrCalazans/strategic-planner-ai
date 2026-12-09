@@ -70,13 +70,13 @@ The five independent DEMO views were queried after creation. Verified active-row
 
 The filtered linked database blocks are separate instances on the evaluator page; each was queried and confirmed to contain only its corresponding filtered view. This avoids placing unfiltered parent database views on the evaluator page.
 
-**Publication URLs supplied:** the user provided custom-domain URLs for both the evaluator-facing page ([DIO | Área de avaliação — Strategic Planner AI](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291)) and the [Habilidades de IA library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516). The user confirmed that both supplied parent-page URLs open in a logged-out/private browser window. Anonymous access to the two parent pages is therefore user-verified. Access to each of the five HAB subpages and five embedded DEMO database views still needs separate verification from that anonymous session. Do not publish the main Strategic Planner AI parent page: its original databases also contain audiovisual automation records.
+**Publication URLs supplied and parent-page access verified by user:** the user provided custom-domain URLs for both the evaluator-facing page ([DIO | Área de avaliação — Strategic Planner AI](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291)) and the [Habilidades de IA library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516). The user confirmed that both parent-page URLs open in a logged-out/private browser window. This confirms anonymous access to the two parent pages only. Access to each of the five HAB subpages and five embedded DEMO database views still needs separate verification from that anonymous session. Do not publish the main Strategic Planner AI parent page: its original databases also contain audiovisual automation records.
 
 ## Other data areas
 
-- **Routine:** 11 sessions are linked to the eight demonstration tasks through textual logical IDs. Their statuses and hours remain hypothetical/planned unless individually evidenced.
+- **Routine:** 11 sessions are linked to the eight demonstration tasks through textual logical IDs. Their planned-hour values total 16.5 hours, matching the action-plan estimate. All 11 sessions remain Planned; no actual session execution is evidenced.
 - **Obstacles:** eight demonstration risks identify affected tasks through textual logical IDs. DEMO-R01 through DEMO-R07 are the original approved set; DEMO-R08 is a complementary preventive risk concerning accidental exposure of personal data.
-- **Tracking:** DEMO-REV-01 is a completed simulated review; DEMO-REV-02 is a planned review. Neither is evidence of actual workshop execution.
+- **Tracking:** DEMO-REV-01 is a completed simulated review (2 planned hours, 1.5 simulated hours, 0.5-hour effort variance, 75% routine adherence, and 12.5% task-count completion). DEMO-REV-02 is a future planned review (3.5 planned hours; actual hours and task counts remain blank; 0% reflects no execution recorded for that future period). Neither is evidence of actual workshop execution.
 
 The risk DEMO-R03 is aligned with the objective's target of eight participants. Likelihood remains undetermined where supporting evidence is absent.
 
@@ -85,7 +85,7 @@ The risk DEMO-R03 is aligned with the objective's target of eight participants. 
 - The five independent DEMO data-source schemas were inspected.
 - The independent DEMO schemas currently use ordinary text, number, select, date, and title properties. No native formula or rollup properties are present in these five DEMO schemas at this audit snapshot.
 - Numeric indicators in the DEMO records, including progress, task counts, and effort totals, are stored values; they should not be described as automatically calculated by the independent databases.
-- The objective view displays 1 completed action, 7 pending actions, 16.5 estimated hours, 0 actual hours, 16.5 remaining hours, and 12.5% progress. These values are recorded in the demonstration dataset.
+- The objective view displays 1 completed action, 7 pending actions, 16.5 estimated hours, and 12.5% task-count progress. In the screenshot reviewed during the final evidence pass, the objective's actual-hours, remaining-hours, and progress fields appear blank; do not describe those blank fields as calculated outputs. No real-world hours have been reported. DEMO-REV-01 separately stores 1.5 simulated hours.
 - The five evaluator-facing DEMO views were queried and returned 1, 8, 11, 8, and 2 rows respectively.
 - Task dependencies, session-to-task references, and obstacle-to-task references in the independent DEMO dataset are represented by logical IDs in text fields, not native Notion relations.
 - The historical LEGADO views retain their original relation, rollup, and formula architecture, but are labeled as not intended for evaluation.
@@ -96,7 +96,7 @@ The risk DEMO-R03 is aligned with the objective's target of eight participants. 
 - The demonstration records use the DEMO- prefix.
 - The evaluator-facing page uses clearly labeled historical views and separate DEMO databases.
 - The audiovisual automation project remains separate and its records were not modified.
-- The evaluator-facing page and the AI Skills library are not yet confirmed as publicly accessible.
+- The user confirmed anonymous access to the evaluator-facing page and the AI Skills library parent page. Anonymous access to each linked HAB subpage and each embedded DEMO database view remains to be confirmed individually.
 - No credentials or real participant personal data should be published.
 
 ## Audit conclusion
@@ -109,6 +109,7 @@ The risk DEMO-R03 is aligned with the objective's target of eight participants. 
 **Five independent DEMO databases and filtered views:** created and queried successfully.  
 **Native formulas/rollups in independent DEMO schemas:** absent at this audit snapshot; numerical indicators are stored values.  
 **Historical LEGADO views:** retained and explicitly labeled not for evaluation.  
-**Public Notion access:** pending manual publication and URL verification.  
+**Public Notion parent-page access:** confirmed by user in a logged-out/private browser.  
+**Public access to HAB subpages and embedded DEMO database views:** pending individual anonymous-session verification.  
 **Full end-to-end automated integration validation:** not claimed.  
 **Audiovisual project separation:** preserved.
