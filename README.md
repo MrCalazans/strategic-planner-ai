@@ -54,7 +54,7 @@ The DIO demonstration is organized on two dedicated Notion pages:
 - [DIO | Área de avaliação — Strategic Planner AI](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291)
 - [Habilidades de IA — skills library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516)
 
-The user has supplied these custom-domain Notion URLs after publication. Their content is accessible to the connected Notion integration, but anonymous access has not yet been independently verified. Before submission, open both URLs in a private/incognito browser window while logged out and confirm that the evaluator can open the five HAB pages and the five independent DEMO databases. Do not publish the main Strategic Planner AI parent page; its original databases also hold audiovisual automation records. See [the Notion integration audit](docs/notion-audit.md).
+The user confirmed that both custom-domain Notion URLs open in a private/incognito browser window while logged out. This verifies anonymous access to the two parent pages. Before submission, separately confirm that the evaluator can open each of the five HAB subpages and the five independent DEMO database views from that anonymous session. Do not publish the main Strategic Planner AI parent page; its original databases also hold audiovisual automation records. See [the Notion integration audit](docs/notion-audit.md).
 
 ## Functional validation
 
