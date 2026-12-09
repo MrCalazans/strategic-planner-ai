@@ -37,7 +37,7 @@ A dedicated page was created in Notion: [DIO | Área de avaliação — Strategi
 
 It contains five historical LEGADO views, explicitly labeled not for evaluation, and five independent DEMO databases. The five independent views were queried and returned 1 objective, 8 tasks, 11 routine sessions, 8 obstacles, and 2 reviews. The filters isolate DEMO-OBJ-01 from the audiovisual automation records that remain in the original databases.
 
-The user supplied custom-domain URLs for the evaluator-facing page ([DIO | Área de avaliação — Strategic Planner AI](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291)) and the [Habilidades de IA library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516). The user confirmed that both parent pages open in a logged-out/private browser window. Anonymous access to the two parent pages is **user-verified**. Separately verify that the five HAB subpages and five independent DEMO database views also open in that anonymous session. The main Strategic Planner AI parent page must not be published because its original databases contain audiovisual automation records.
+The user supplied custom-domain URLs for the evaluator-facing page ([DIO | Área de avaliação — Strategic Planner AI](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291)) and the [Habilidades de IA library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516). The user confirmed that both parent pages open in a logged-out/private browser window. Anonymous access to the two parent pages is **user-verified**. The user also supplied a screenshot confirming that HAB-01 opens without login. HAB-02 through HAB-05 and the five independent DEMO database views still require individual verification in that anonymous session. The main Strategic Planner AI parent page must not be published because its original databases contain audiovisual automation records.
 
 ## Data and calculation qualification
 
@@ -73,8 +73,10 @@ DEMO-T01 is marked Concluído only as a simulated state in the educational scena
 - [x] Confirm that the independent DEMO schemas use stored values rather than native formulas/rollups; document this limitation instead of implying automatic calculations.
 - [x] Publish the evaluator-facing parent page and verify its URL in a logged-out/private browser.
 - [x] Publish the AI Skills library parent page and verify its URL in a logged-out/private browser.
-- [ ] Verify each of the five HAB subpages and five independent DEMO database views in the logged-out/private browser.
-- [x] Capture and review the principal Notion evidence screenshots in the conversation; decide which selected images, if any, should be added to the public repository.
+- [x] Verify HAB-01 opens in the logged-out/private browser (user screenshot supplied).
+- [ ] Verify HAB-02 through HAB-05 and the five independent DEMO database views in the logged-out/private browser.
+- [x] Publish the 41 CT-01 to CT-06 screenshots in their six folders and the original consolidated PDF in the public repository.
+- [x] Update the README repository tree and direct links to the CT folders and PDF.
 - [ ] Complete the final repository consistency review and submit the project to DIO.
 
 ## Evidence policy
