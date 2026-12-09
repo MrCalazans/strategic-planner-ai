@@ -37,7 +37,7 @@ A dedicated page was created in Notion: [DIO | Área de avaliação — Strategi
 
 It contains five historical LEGADO views, explicitly labeled not for evaluation, and five independent DEMO databases. The five independent views were queried and returned 1 objective, 8 tasks, 11 routine sessions, 8 obstacles, and 2 reviews. The filters isolate DEMO-OBJ-01 from the audiovisual automation records that remain in the original databases.
 
-The user supplied custom-domain URLs for the evaluator-facing page ([DIO | Área de avaliação — Strategic Planner AI](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291)) and the [Habilidades de IA library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516). The user confirmed that both parent pages open in a logged-out/private browser window. Anonymous access to the two parent pages is **user-verified**. The user also supplied a screenshot confirming that HAB-01 opens without login. HAB-02 through HAB-05 and the five independent DEMO database views still require individual verification in that anonymous session. The main Strategic Planner AI parent page must not be published because its original databases contain audiovisual automation records.
+The user supplied custom-domain URLs for the evaluator-facing page ([DIO | Área de avaliação — Strategic Planner AI](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291)) and the [Habilidades de IA library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516). The user confirmed that both parent pages open in a logged-out/private browser window. Anonymous access to the two parent pages is **user-verified**. The user also supplied screenshots confirming that HAB-01, HAB-02, and DEMO-02 open without login, and confirmed that HAB-02 through HAB-05 and the five independent DEMO database views opened in the anonymous session. The main Strategic Planner AI parent page must not be published because its original databases contain audiovisual automation records.
 
 ## Data and calculation qualification
 
@@ -74,10 +74,10 @@ DEMO-T01 is marked Concluído only as a simulated state in the educational scena
 - [x] Publish the evaluator-facing parent page and verify its URL in a logged-out/private browser.
 - [x] Publish the AI Skills library parent page and verify its URL in a logged-out/private browser.
 - [x] Verify HAB-01 opens in the logged-out/private browser (user screenshot supplied).
-- [ ] Verify HAB-02 through HAB-05 and the five independent DEMO database views in the logged-out/private browser.
+- [x] Verify HAB-02 through HAB-05 and the five independent DEMO database views in the logged-out/private browser (user-confirmed; DEMO-02 screenshot supplied on 9 December 2026).
 - [x] Publish the 41 CT-01 to CT-06 screenshots in their six folders and the original consolidated PDF in the public repository.
 - [x] Update the README repository tree and direct links to the CT folders and PDF.
-- [ ] Complete the final repository consistency review and submit the project to DIO.
+- [x] Complete the final repository consistency review. The DIO submission itself remains a user action.
 
 ## Evidence policy
 
@@ -89,3 +89,8 @@ Screenshots and records should show the actual application state. Do not fabrica
 A separate consolidated report records six test groups: CT-01 hour propagation, CT-02 status and completion indicators, CT-03 positive performance, CT-04 effort overrun, CT-05 seven deadline conditions, and CT-06 restored-state verification. The source archive contains 41 screenshots distributed across those groups. This series is distinct from the five HAB skill scenario tests and must not be conflated with them.
 
 The report records restoration of the tested task statuses, actual hours, indicators, and objective deadline after the scenarios. This is a statement from the historical report, not a fresh verification of the live Notion state. See [the CT-01 to CT-06 evidence report](functional-test-evidence.md).
+
+
+## Final anonymous-access confirmation — 9 December 2026
+
+The user confirmed that the five HAB skill pages and the five independent DEMO database views opened in a logged-out/private browser. Screenshots additionally show the evaluator-facing page, the Habilidades de IA library page, HAB-01, HAB-02, and DEMO-02. The evaluator-facing page and skills library were visibly accessible without an authenticated Notion session. This confirms page-level public access; it does not independently verify every internal Notion relation, formula, rollup, or permission edge case.
