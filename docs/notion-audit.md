@@ -70,7 +70,7 @@ The five independent DEMO views were queried after creation. Verified active-row
 
 The filtered linked database blocks are separate instances on the evaluator page; each was queried and confirmed to contain only its corresponding filtered view. This avoids placing unfiltered parent database views on the evaluator page.
 
-**Publication is not yet complete.** The Notion connector used for this audit does not expose a publish/share permission action. The user must publish the evaluator-facing page through Notion's Share → Publish interface and verify the resulting public URL. The **Habilidades de IA** library must also be published, with its five HAB subpages available to evaluators. Do not publish the main Strategic Planner AI parent page: its original databases also contain audiovisual automation records.
+**Publication URLs supplied:** the user provided custom-domain URLs for both the evaluator-facing page ([DIO | Área de avaliação — Strategic Planner AI](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291)) and the [Habilidades de IA library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516). The Notion connector can read both pages and their content, but this does not prove anonymous access. Independent verification in a logged-out/private browser window remains pending. Do not publish the main Strategic Planner AI parent page: its original databases also contain audiovisual automation records.
 
 ## Other data areas
 
