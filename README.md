@@ -95,6 +95,8 @@ strategic-planner-ai/
 
 ## Documentation
 
+- [Functional test evidence — CT-01 to CT-06](docs/functional-test-evidence.md)
+
 - [Architecture](docs/architecture.md)
 - [Demonstration case study](docs/demo-case-study.md)
 - [Five planning skills](docs/skills.md)
