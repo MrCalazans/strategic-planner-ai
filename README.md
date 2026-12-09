@@ -51,10 +51,10 @@ All case data is hypothetical and educational. The workshop has not been represe
 
 The DIO demonstration is organized on two dedicated Notion pages:
 
-- [DIO | Evaluator area — Strategic Planner AI](https://app.notion.com/p/43162ee4140c81288584eb9b8b4fd291)
-- [AI Skills library](https://app.notion.com/p/43062ee4140c80fe9220c4993996e516)
+- [DIO | Área de avaliação — Strategic Planner AI](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291)
+- [Habilidades de IA — skills library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516)
 
-**Public access is still pending manual publication in Notion.** The Notion connector used for this audit can inspect the pages but does not expose the required publish/share permission action. Publish the evaluator area and the AI Skills library through Notion's Share → Publish interface, then verify both published URLs in a private/incognito browser window while logged out. Do not publish the main Strategic Planner AI parent page; it contains unfiltered databases that also hold audiovisual automation records. See [the Notion integration audit](docs/notion-audit.md).
+The user has supplied these custom-domain Notion URLs after publication. Their content is accessible to the connected Notion integration, but anonymous access has not yet been independently verified. Before submission, open both URLs in a private/incognito browser window while logged out and confirm that the evaluator can open the five HAB pages and the five independent DEMO databases. Do not publish the main Strategic Planner AI parent page; its original databases also hold audiovisual automation records. See [the Notion integration audit](docs/notion-audit.md).
 
 ## Functional validation
 
