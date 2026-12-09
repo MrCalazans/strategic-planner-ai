@@ -77,7 +77,7 @@ Neither record should be interpreted as actual workshop delivery or real partici
 
 ## Evaluator access
 
-The filtered Notion demonstration views are organized on the [DIO evaluator page](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291). The five HAB skills are listed in the [Habilidades de IA library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516). The user confirmed that both parent pages open in a logged-out/incognito browser. Access to each individual HAB subpage and each embedded DEMO database view still requires confirmation in that anonymous session.
+The filtered Notion demonstration views are organized on the [DIO evaluator page](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291). The five HAB skills are listed in the [Habilidades de IA library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516). The user confirmed that both parent pages open in a logged-out/incognito browser and supplied a screenshot showing HAB-01 opening without login. HAB-02 through HAB-05 and each embedded DEMO database view still require confirmation in that anonymous session.
 
 ## Integrity and privacy
 
