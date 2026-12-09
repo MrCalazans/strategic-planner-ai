@@ -54,8 +54,8 @@ The Notion objective view displays:
 - **1 of 8 tasks complete** (12.5% by task count).
 - **7 pending tasks**.
 - **16.5 estimated hours**.
-- **0 actual hours recorded**.
-- **16.5 estimated hours remaining**.
+- **No real-world hours reported**; the objective record's actual-hours field is blank.
+- **1.5 simulated hours** appear in DEMO-REV-01 as part of the hypothetical review; they are not actual execution.
 
 The task list separately shows one task in progress and six not started. These values describe the demonstration record only. They are not real execution metrics.
 
@@ -77,7 +77,7 @@ Neither record should be interpreted as actual workshop delivery or real partici
 
 ## Evaluator access
 
-The filtered Notion demonstration views are organized on the [DIO evaluator page](https://app.notion.com/p/43162ee4140c81288584eb9b8b4fd291). The five HAB skills are listed in the [AI Skills library](https://app.notion.com/p/43062ee4140c80fe9220c4993996e516). These are workspace links; public publication has not yet been confirmed.
+The filtered Notion demonstration views are organized on the [DIO evaluator page](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291). The five HAB skills are listed in the [Habilidades de IA library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516). The user confirmed that both parent pages open in a logged-out/incognito browser. Access to each individual HAB subpage and each embedded DEMO database view still requires confirmation in that anonymous session.
 
 ## Integrity and privacy
 
