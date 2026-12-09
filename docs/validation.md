@@ -27,7 +27,7 @@ A separate Notion case study has been created for the DIO educational submission
 - Eight demonstration obstacles, using textual logical IDs.
 - Two demonstration review records.
 - Objective view: **1 of 8 tasks complete (12.5%)**, 1 in progress, and 6 not started.
-- Actual hours displayed in the objective: **0**; estimated remaining hours: **16.5**.
+- Objective record: the actual-hours field appeared blank in the screenshot reviewed. No real-world hours have been reported. DEMO-REV-01 separately contains 1.5 simulated hours.
 
 All of these are demonstration data. They do not establish that a workshop occurred or that any participant attended.
 
@@ -37,7 +37,7 @@ A dedicated page was created in Notion: [DIO | Área de avaliação — Strategi
 
 It contains five historical LEGADO views, explicitly labeled not for evaluation, and five independent DEMO databases. The five independent views were queried and returned 1 objective, 8 tasks, 11 routine sessions, 8 obstacles, and 2 reviews. The filters isolate DEMO-OBJ-01 from the audiovisual automation records that remain in the original databases.
 
-The user supplied custom-domain URLs for the evaluator-facing page ([DIO | Área de avaliação — Strategic Planner AI](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291)) and the [Habilidades de IA library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516). The user confirmed that both parent pages open in a logged-out/private browser window. Anonymous access to the two parent pages is **user-verified**. Separately verify that the five HAB subpages and five independent DEMO databases also open in that anonymous session. The main Strategic Planner AI parent page must not be published because its original databases contain audiovisual automation records.
+The user supplied custom-domain URLs for the evaluator-facing page ([DIO | Área de avaliação — Strategic Planner AI](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291)) and the [Habilidades de IA library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516). The user confirmed that both parent pages open in a logged-out/private browser window. Anonymous access to the two parent pages is **user-verified**. Separately verify that the five HAB subpages and five independent DEMO database views also open in that anonymous session. The main Strategic Planner AI parent page must not be published because its original databases contain audiovisual automation records.
 
 ## Data and calculation qualification
 
@@ -70,11 +70,12 @@ DEMO-T01 is marked Concluído only as a simulated state in the educational scena
 - [x] Create an evaluator-facing page with historical LEGADO references and five independent DEMO databases.
 - [x] Query and verify the five independent DEMO views.
 - [x] Inspect the five independent DEMO schemas and document the absence of native formulas/rollups.
-- [ ] Decide whether to add local formulas to the independent DEMO schemas, without introducing cross-base relations.
-- [ ] Publish the evaluator-facing page and verify its public URL.
-- [ ] Publish the AI Skills library and verify access to all five HAB subpages.
-- [ ] Capture and review final screenshots for the educational submission.
-- [ ] Review the final repository contents before submitting the DIO project.
+- [x] Confirm that the independent DEMO schemas use stored values rather than native formulas/rollups; document this limitation instead of implying automatic calculations.
+- [x] Publish the evaluator-facing parent page and verify its URL in a logged-out/private browser.
+- [x] Publish the AI Skills library parent page and verify its URL in a logged-out/private browser.
+- [ ] Verify each of the five HAB subpages and five independent DEMO database views in the logged-out/private browser.
+- [x] Capture and review the principal Notion evidence screenshots in the conversation; decide which selected images, if any, should be added to the public repository.
+- [ ] Complete the final repository consistency review and submit the project to DIO.
 
 ## Evidence policy
 
