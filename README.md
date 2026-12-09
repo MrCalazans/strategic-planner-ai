@@ -43,7 +43,7 @@ The DIO demonstration dataset is separate from the audiovisual automation projec
 - **Budget assumption:** zero; no subscriptions, purchases, or paid services are authorized.
 - **Action plan:** 8 linked tasks with a total estimated effort of 16.5 hours.
 - **Progress snapshot:** 1 of 8 tasks marked complete (12.5%), 1 in progress, and 6 not started in the demonstration record.
-- **Actual hours:** 0 recorded; estimated remaining effort: 16.5 hours, as shown in the objective view.
+- **Real execution:** no real-world hours have been reported. The objective record's actual-hours field is blank; the completed review contains 1.5 simulated hours, explicitly labeled as demonstration data.
 
 All case data is hypothetical and educational. The workshop has not been represented as a real event. The date is a planning deadline, not evidence that the workshop is scheduled or will occur. See [the demonstration case study](docs/demo-case-study.md).
 
@@ -54,7 +54,7 @@ The DIO demonstration is organized on two dedicated Notion pages:
 - [DIO | Área de avaliação — Strategic Planner AI](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291)
 - [Habilidades de IA — skills library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516)
 
-The user confirmed that both custom-domain Notion URLs open in a private/incognito browser window while logged out. This verifies anonymous access to the two parent pages. Before submission, separately confirm that the evaluator can open each of the five HAB subpages and the five independent DEMO database views from that anonymous session. Do not publish the main Strategic Planner AI parent page; its original databases also hold audiovisual automation records. See [the Notion integration audit](docs/notion-audit.md).
+The user confirmed that both custom-domain Notion parent-page URLs open in a private/incognito browser window while logged out. Anonymous access to those two parent pages is user-verified. Before submission, separately confirm that the five HAB subpages and five independent DEMO database views also open from that anonymous session. Do not publish the main Strategic Planner AI parent page; its original databases also hold audiovisual automation records. See [the Notion integration audit](docs/notion-audit.md).
 
 ## Functional validation
 
