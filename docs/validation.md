@@ -22,12 +22,12 @@ A separate Notion case study has been created for the DIO educational submission
 - Recorded deadline: **8 March 2027**.
 - Weekly capacity assumption: **4 hours**.
 - Budget assumption: **zero**.
-- Eight linked tasks with **16.5 estimated hours** in total.
-- Eleven linked routine sessions.
-- Eight linked obstacles.
+- Eight demonstration tasks with **16.5 estimated hours** in total.
+- Eleven linked routine sessions, using textual logical IDs.
+- Eight demonstration obstacles, using textual logical IDs.
 - Two demonstration review records.
 - Objective view: **1 of 8 tasks complete (12.5%)**, 1 in progress, and 6 not started.
-- Actual hours displayed: **0**; estimated remaining hours: **16.5**.
+- Actual hours displayed in the objective: **0**; estimated remaining hours: **16.5**.
 
 All of these are demonstration data. They do not establish that a workshop occurred or that any participant attended.
 
@@ -35,33 +35,44 @@ All of these are demonstration data. They do not establish that a workshop occur
 
 A dedicated page was created in Notion: [DIO | Área de avaliação — Strategic Planner AI](https://app.notion.com/p/43162ee4140c81288584eb9b8b4fd291).
 
-It contains five filtered linked database views. Their verified active row counts are 1 objective, 8 tasks, 11 routine sessions, 8 obstacles, and 2 reviews. The filters isolate DEMO-OBJ-01 from the audiovisual automation records that remain in the original databases.
+It contains five historical LEGADO views, explicitly labeled not for evaluation, and five independent DEMO databases. The five independent views were queried and returned 1 objective, 8 tasks, 11 routine sessions, 8 obstacles, and 2 reviews. The filters isolate DEMO-OBJ-01 from the audiovisual automation records that remain in the original databases.
 
-The evaluator-facing page has **not yet been published**. Public access must be enabled manually in Notion using Share → Publish, then verified using the resulting published URL. The main Strategic Planner AI parent page must not be published for this purpose because it contains the original, unfiltered databases.
+The evaluator-facing page has **not yet been published**. Public access must be enabled manually in Notion using Share → Publish, then verified using the resulting published URL. The **Habilidades de IA** library must also be published, with the five HAB subpages available to evaluators. The main Strategic Planner AI parent page must not be published because its original databases contain audiovisual automation records.
+
+## Data and calculation qualification
+
+The five independent DEMO data-source schemas were inspected. They currently contain standard text, number, select, date, and title properties; they do not contain native formula or rollup properties.
+
+Consequently:
+- Progress percentages, task counts, and effort totals shown in DEMO records are stored demonstration values, not live formulas.
+- Cross-base references use textual logical IDs rather than native Notion relations.
+- The independent DEMO databases should not be described as automatically synchronizing or aggregating information across bases.
+- The legacy databases retain their original relation, rollup, and formula architecture, but their views are clearly labeled as historical and not for evaluation.
 
 ## Important qualification
 
 The functional tests establish that the five skill workflows were reviewed and approved in hypothetical scenarios. They do **not** establish that:
-- every live Notion record is internally consistent;
-- every database relation or formula has been exhaustively tested;
+- every live Notion record is internally consistent beyond the checks documented in the audit;
+- every formula, rollup, or relation in the legacy architecture has been exhaustively tested;
+- the independent DEMO databases automatically calculate or synchronize cross-base indicators;
 - all plugin operations have been tested end to end;
-- all changes are automatically synchronized;
 - the project is production-ready.
 
-DEMO-T01 is marked Concluído only as a simulated state in the educational scenario. Its related session DEMO-S01 remains Planejada and not executed; actual hours have not been recorded. This distinction is now stated in the task record and the evaluator-facing page.
+DEMO-T01 is marked Concluído only as a simulated state in the educational scenario. Its related session DEMO-S01 remains Planejada and not executed; actual hours have not been recorded. This distinction is stated in the task record and the evaluator-facing page.
 
 ## Remaining verification
 
-- [x] Create a separate demonstration objective and link eight demonstration tasks.
+- [x] Create a separate demonstration objective and eight demonstration tasks.
 - [x] Record the five HAB skill-level scenario approvals.
 - [x] Reconcile the DEMO-R03 description with the objective's target of eight participants.
 - [x] Confirm the objective view displays 12.5% progress, one completed action, and seven pending actions.
 - [x] Clarify the simulated completion state of DEMO-T01 and the planned status of DEMO-S01.
-- [x] Create an evaluator-facing page with filtered views for all five data areas.
-- [x] Query and verify the five filtered views.
+- [x] Create an evaluator-facing page with historical LEGADO references and five independent DEMO databases.
+- [x] Query and verify the five independent DEMO views.
+- [x] Inspect the five independent DEMO schemas and document the absence of native formulas/rollups.
+- [ ] Decide whether to add local formulas to the independent DEMO schemas, without introducing cross-base relations.
 - [ ] Publish the evaluator-facing page and verify its public URL.
-- [ ] Complete formula-by-formula and relation-direction validation.
-- [ ] Complete an end-to-end integration test with clearly labeled demonstration data.
+- [ ] Publish the AI Skills library and verify access to all five HAB subpages.
 - [ ] Capture and review final screenshots for the educational submission.
 - [ ] Review the final repository contents before submitting the DIO project.
 
