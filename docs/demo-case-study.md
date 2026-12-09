@@ -34,7 +34,7 @@ The objective is related to eight tasks:
 | DEMO-T08 | Assess and document results | High | 0.75 h | Not started |
 | | **Total** | | **16.50 h** | |
 
-*The status is a simulated state recorded for the demonstration review, not evidence that a real workshop-planning activity was performed. The task's observation field still contains wording that says “Não realizada”; this inconsistency is documented in the [Notion audit](notion-audit.md).
+*DEMO-T01 is marked complete only as a simulated state to demonstrate the review workflow. Its related session DEMO-S01 remains Planned and not executed; no actual hours have been recorded. This status is not evidence that real work was performed.
 
 ## Dependency outline
 
@@ -74,6 +74,10 @@ Likelihood remains unknown when there is insufficient evidence. DEMO-R03 is alig
 - DEMO-REV-02: planned review.
 
 Neither record should be interpreted as actual workshop delivery or real participant outcomes.
+
+## Evaluator access
+
+The filtered Notion demonstration views are organized on the [DIO evaluator page](https://app.notion.com/p/43162ee4140c81288584eb9b8b4fd291). The five HAB skills are listed in the [AI Skills library](https://app.notion.com/p/43062ee4140c80fe9220c4993996e516). These are workspace links; public publication has not yet been confirmed.
 
 ## Integrity and privacy
 
