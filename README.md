@@ -54,7 +54,7 @@ The DIO demonstration is organized on two dedicated Notion pages:
 - [DIO | Área de avaliação — Strategic Planner AI](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291)
 - [Habilidades de IA — skills library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516)
 
-The user confirmed that both custom-domain Notion parent-page URLs open in a private/incognito browser window while logged out. Anonymous access to those two parent pages is user-verified. Before submission, separately confirm that the five HAB subpages and five independent DEMO database views also open from that anonymous session. Do not publish the main Strategic Planner AI parent page; its original databases also hold audiovisual automation records. See [the Notion integration audit](docs/notion-audit.md).
+The user confirmed that both custom-domain Notion parent-page URLs open in a private/incognito browser window while logged out. Anonymous access to both parent pages is user-verified. HAB-01 has additionally been opened successfully in the logged-out browser, as shown in the user's screenshot. HAB-02 through HAB-05 and the five independent DEMO database views still require individual anonymous-session verification. Do not publish the main Strategic Planner AI parent page; its original databases also hold audiovisual automation records. See [the Notion integration audit](docs/notion-audit.md).
 
 ## Functional validation
 
@@ -85,17 +85,37 @@ The approvals establish that the skill workflows were reviewed in hypothetical s
 ```text
 strategic-planner-ai/
 ├── README.md
-└── docs/
-    ├── architecture.md
-    ├── demo-case-study.md
-    ├── notion-audit.md
-    ├── skills.md
-    └── validation.md
+├── docs/
+│   ├── architecture.md
+│   ├── demo-case-study.md
+│   ├── functional-test-evidence.md
+│   ├── notion-audit.md
+│   ├── skills.md
+│   └── validation.md
+└── evidence/
+    └── functional-tests/
+        ├── CT-01/  (4 screenshots)
+        ├── CT-02/  (4 screenshots)
+        ├── CT-03/  (3 screenshots)
+        ├── CT-04/  (9 screenshots)
+        ├── CT-05/  (15 screenshots)
+        ├── CT-06/  (6 screenshots)
+        ├── README.md
+        └── Strategic_Planner_AI_Relatorio_Consolidado_Testes_Funcionais_v1.0.pdf
 ```
 
-## Documentation
+The repository contains 41 original screenshots across the six CT folders and the consolidated source PDF. See the [evidence directory](evidence/functional-tests/README.md), [CT report](docs/functional-test-evidence.md), and [original PDF report](evidence/functional-tests/Strategic_Planner_AI_Relatorio_Consolidado_Testes_Funcionais_v1.0.pdf).
 
-- [Functional test evidence — CT-01 to CT-06](docs/functional-test-evidence.md)
+## Documentation and test evidence
+
+- [Consolidated functional test report — CT-01 to CT-06](docs/functional-test-evidence.md)
+- [Original consolidated PDF report](evidence/functional-tests/Strategic_Planner_AI_Relatorio_Consolidado_Testes_Funcionais_v1.0.pdf)
+- [CT-01 — Hour propagation (4 screenshots)](evidence/functional-tests/CT-01/)
+- [CT-02 — Status updates (4 screenshots)](evidence/functional-tests/CT-02/)
+- [CT-03 — Positive performance (3 screenshots)](evidence/functional-tests/CT-03/)
+- [CT-04 — Hour overrun (9 screenshots)](evidence/functional-tests/CT-04/)
+- [CT-05 — Deadline conditions (15 screenshots)](evidence/functional-tests/CT-05/)
+- [CT-06 — Restored-state verification (6 screenshots)](evidence/functional-tests/CT-06/)
 
 - [Architecture](docs/architecture.md)
 - [Demonstration case study](docs/demo-case-study.md)
