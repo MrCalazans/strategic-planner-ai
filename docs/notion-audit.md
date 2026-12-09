@@ -1,68 +1,87 @@
 # Notion Integration Audit
 
-**Audit date:** 2026-12-08  
-**Scope:** read-only inspection of the Strategic Planner AI parent page and its five linked Notion databases.  
-**Writes performed:** none. No Notion records, properties, relations, formulas, or views were changed.
+**Audit snapshot:** 2026-12-09  
+**Scope:** read-only inspection of the Strategic Planner AI parent page, the separate demonstration objective, linked tasks, and the five planning data areas.  
+**Writes performed during this audit:** none. The two task-status changes described below were separately authorized by the user and confirmed by the Notion connector before this documentation update.
 
 ## Executive finding
 
-The parent page is titled **Strategic Planner AI** and links to five databases: Objetivos, Plano de ação, Rotina, Obstáculos, and Acompanhamento. The databases and their schemas exist. However, the active records currently returned by their saved views belong to a separate project: **“Finalizar um sistema de automação de vídeos com I.A”**.
+The Strategic Planner AI parent page links to five databases: Objetivos, Plano de ação, Rotina, Obstáculos, and Acompanhamento.
 
-Consequently, the current workspace structure is present, but the contents are not yet a dedicated Strategic Planner AI project dataset. This distinction must be resolved or explicitly explained before submission.
+A separate demonstration dataset now exists under the logical identifier **DEMO-OBJ-01**. It is explicitly described in Notion as an educational, hypothetical case independent of the audiovisual automation project. Its related tasks use the DEMO-T identifiers and link to the demonstration objective.
 
-## Active record inventory
+This resolves the earlier concern that the active workspace records were solely the audiovisual automation project. The audiovisual project remains a separate workstream and must not be modified, copied into this repository, or exposed through this documentation.
 
-| Database | Active records returned | Observed content |
-| --- | ---: | --- |
-| Objetivos | 1 | One objective about completing an AI video-automation system |
-| Plano de ação | 10 | Ten tasks linked to that video-automation objective |
-| Rotina | 9 | Nine sessions linked to the first two tasks |
-| Obstáculos | 8 | Eight risks linked to the video-automation tasks |
-| Acompanhamento | 3 | Three completed review records; their observations identify them as demonstrative or fictional |
-| **Total** | **31** | Active rows returned; saved views reported no additional pages |
+## Demonstration objective
 
-## Relationship and content observations
+| Field | Current recorded value |
+| --- | --- |
+| Logical ID | DEMO-OBJ-01 |
+| Case | Organize a hypothetical introductory Excel workshop for beginners |
+| Planning start | 8 December 2026 |
+| Recorded deadline | 8 March 2027 |
+| Weekly capacity assumption | 4 hours |
+| Budget assumption | Zero |
+| Total linked tasks | 8 |
+| Estimated total effort | 16.5 hours |
+| Recorded actual hours | 0 |
+| Remaining estimated hours | 16.5 hours |
+| Progress | 12.5% |
+| Completed task count | 1 |
+| Pending task count | 7 |
 
-- The objective record (ID 14) is titled **“Finalizar um sistema de automação de vídeos com I.A”** and has status **Em execução**.
-- The objective has a relation to ten action-plan records. All ten returned tasks point back to that same objective.
-- The nine routine sessions link to the first two tasks: defining requirements/architecture and configuring the development environment.
-- The eight obstacle records (IDs 2–9) link to tasks in the video-automation plan. Their risk probabilities are populated with values such as Alta, Moderada, and Baixa.
-- The three tracking records are marked Concluída, but their observation text explicitly calls them demonstrative or fictional scenarios. They must not be presented as actual project execution.
-- The Acompanhamento schema contains numeric task-count fields, but no explicit relation property to the action-plan database was present in the fetched schema.
-- The fetched schemas define multiple formulas and rollups. Saved-view results exposed formula/rollup result references rather than computed values, so formula correctness and runtime calculations were **not verified** in this audit.
-- The Obstáculos database contains the properties **Probabilidade**, **Impacto**, **Pontuação de risco**, and **Nível de risco**. This is a configured quantitative risk structure; it differs from the later HAB-04 hypothetical test where probabilities were deliberately left undetermined.
+The objective description states that all resources, activities, hours, results, and commitments are hypothetical. The workshop date remains undefined; the deadline is a planning boundary, not a confirmed event date.
 
-## Schema-level observations
+## Demonstration action-plan snapshot
 
-The five databases expose the expected broad roles and several relations:
+The objective is related to eight tasks. Their recorded states at the audit snapshot are:
 
-- Objetivos → Plano de ação (relation: Ações relacionadas)
-- Plano de ação → Objetivos (Objetivo relacionado)
-- Plano de ação → Obstáculos (Obstáculos relacionados)
-- Plano de ação → Rotina (Sessões relacionadas)
-- Rotina → Plano de ação (Tarefa relacionada)
-- Obstáculos → Plano de ação (Tarefas afetadas)
+| Logical ID | Task | Estimated hours | Status |
+| --- | --- | ---: | --- |
+| DEMO-T01 | Define workshop content and structure | 1.50 | Concluded in the demonstration status |
+| DEMO-T02 | Define exercises and assessment criteria | 2.50 | Not started |
+| DEMO-T03 | Verify free tools and access | 2.25 | In progress |
+| DEMO-T04 | Prepare teaching materials | 3.00 | Not started |
+| DEMO-T05 | Invite participants and verify access | 3.00 | Not started |
+| DEMO-T06 | Test the operation | 1.50 | Not started |
+| DEMO-T07 | Deliver the workshop | 2.00 | Not started |
+| DEMO-T08 | Assess and document results | 0.75 | Not started |
+| **Total** | | **16.50** | |
 
-The schemas include formulas/rollups for objective progress and time, risk scoring, and tracking indicators. The presence of a formula definition is not evidence that its output is correct; formula source and representative calculations still need testing.
+The objective view displays 1 completed task, 7 pending tasks, and 12.5% progress. The task-status changes for DEMO-T01 and DEMO-T03 were authorized by the user and confirmed by the Notion connector. These are demonstration states, not claims of real-world execution.
 
-## Required decisions before DIO submission
+**Open consistency note:** DEMO-T01's status is Concluído, while its task-level observation text still says “Não realizada” and its page content says no activity was executed. The demonstration review treats the status as a simulated state. The conflicting task-level wording should be reconciled before claiming that the record is internally consistent. No change to that wording is asserted here.
 
-1. Decide whether the existing video-automation records are intentionally being used as a demonstration dataset for the Strategic Planner AI, or whether the DIO deliverable requires a separate, clean case-study dataset.
-2. If a separate dataset is required, create or populate it only after confirming the expected scope and obtaining explicit approval. Do not overwrite the existing video-automation records.
-3. Inspect formula definitions and validate calculations using controlled test cases.
-4. Verify every relation in both directions, including whether all nine routine sessions are intentionally limited to the first two tasks.
-5. Decide whether Acompanhamento needs a task relation or whether its numeric planned/completed task counts are intentional.
-6. Review the eight risk probabilities against their evidence and the intended risk methodology.
-7. Capture screenshots of the actual Notion workspace and test outputs. Clearly label any hypothetical scenario data.
+## Other data areas
+
+- **Routine:** demonstration sessions have been created and related to the demonstration tasks. The session records and their time allocations should be treated as planned or simulated unless individually evidenced.
+- **Obstacles:** seven risks belong to the originally approved HAB-04 set. DEMO-R08 is an additional preventive risk concerning accidental exposure of personal data; it is not retroactively counted as one of the seven approved risks.
+- **Tracking:** DEMO-REV-01 is a completed simulated review, and DEMO-REV-02 is a planned review. The records must not be interpreted as actual workshop execution.
+
+The risk DEMO-R03 was reconciled to refer to the objective's target of 8 participants. Risk likelihood remains unknown where supporting evidence is absent. DEMO-R08 remains a complementary preventive record.
+
+## Relations, formulas, and limits
+
+- The objective-to-task relation and task-to-objective relation were inspected for the eight demonstration tasks.
+- Task records include relations to routine sessions and relevant obstacle records.
+- The objective view visibly reports 1 completed action, 7 pending actions, 16.5 estimated hours, 0 actual hours, 16.5 remaining hours, and 12.5% progress.
+- The screenshot of the objective view confirms these displayed values at the time of capture.
+- A complete formula-by-formula validation, exhaustive relation-direction test, and end-to-end automated integration test have not been established by this snapshot.
+
+## Privacy and separation
+
+- The demonstration records use the DEMO- prefix.
+- The case is explicitly hypothetical and educational.
+- No private Notion workspace access is granted by this GitHub repository.
+- No credentials, personal participant data, or private audiovisual project files should be published here.
+- The audiovisual automation project is separate and remains outside this repository's scope.
 
 ## Audit conclusion
 
-**Structural presence: confirmed.** The parent page and five databases exist, and their schemas expose the expected broad planning functions.
-
-**Dedicated Strategic Planner AI dataset: not confirmed.** The active data currently describes the user's separate AI video-automation project.
-
-**Relations: partially confirmed.** Relation properties and linked records are present, but completeness and business correctness require further validation.
-
-**Formulas and rollups: not validated.** Their definitions exist, but output correctness has not been established.
-
-**Data integrity: preserved.** This audit was read-only and made no changes to Notion.
+**Separate demonstration dataset:** confirmed.  
+**Eight objective-linked tasks:** confirmed.  
+**Objective progress display:** 12.5%, with 1 completed and 7 pending, confirmed by the Notion page view.  
+**R03 alignment with the eight-person target:** confirmed by user-provided screenshot.  
+**R08 classification as a complementary risk:** retained.  
+**Full formula and end-to-end integration validation:** not yet claimed.  
+**Audiovisual project separation:** preserved by scope and documentation.
