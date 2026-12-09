@@ -2,13 +2,13 @@
 
 An AI-assisted planning workspace built around Notion and ChatGPT. It guides a user through defining an objective, translating it into an actionable plan, adapting that plan to a routine, anticipating obstacles, and reviewing progress.
 
-> **Project status:** documentation and integration audit in progress. The five HAB skills have completed functional scenario tests. Those tests included explicitly hypothetical educational scenarios; they do not by themselves establish that every Notion database relation, automation, or production workflow has been verified.
+> **Project status:** the five HAB skills have completed functional scenario tests. A separate, clearly labeled Notion demonstration dataset has been created for the DIO educational project. The current dataset is hypothetical; its records do not represent a real workshop or real-world execution.
 
 ## Purpose
 
-Strategic Planner AI is designed to help users move through a structured planning cycle while preserving user-defined goals, constraints, and approval decisions.
+Strategic Planner AI is designed to help users move from an initial intention to a structured, reviewable plan while preserving user-defined goals, constraints, and approval decisions.
 
-The workflow is organized into five skills:
+## The five planning skills
 
 1. **HAB-01 — Clarify and record the objective:** establish the objective, motivation, deadline, success criteria, assumptions, and open questions.
 2. **HAB-02 — Turn the objective into an action plan:** decompose the objective into activities, dependencies, priorities, deliverables, and completion criteria.
@@ -16,9 +16,9 @@ The workflow is organized into five skills:
 4. **HAB-04 — Anticipate obstacles and define alternatives:** identify risks, impacts, warning signs, preventive measures, contingencies, and decision gates.
 5. **HAB-05 — Review progress:** compare planned and reported work, calculate progress indicators, identify variances, and propose corrective actions.
 
-## Workspace architecture
+## Notion workspace architecture
 
-The Notion workspace is organized around five complementary data areas:
+The workspace uses five complementary data areas:
 
 | Area | Responsibility |
 | --- | --- |
@@ -32,7 +32,26 @@ The intended operating cycle is:
 
 `Objective → Action Plan → Routine → Risk Review → Progress Review`
 
-A review may reveal that an earlier decision needs reconsideration. Changes to goals, deadlines, budgets, or commitments remain subject to the user's approval.
+## Demonstration case
+
+The DIO demonstration dataset is separate from the audiovisual automation project and uses the logical identifier **DEMO-OBJ-01**.
+
+- **Case:** organize a hypothetical, free, online introductory Excel workshop.
+- **Planning start:** 8 December 2026.
+- **Recorded deadline:** 8 March 2027.
+- **Capacity assumption:** up to 4 hours per week.
+- **Budget assumption:** zero; no subscriptions, purchases, or paid services are authorized.
+- **Action plan:** 8 linked tasks with a total estimated effort of 16.5 hours.
+- **Progress snapshot:** 1 of 8 tasks marked complete (12.5%), 1 in progress, and 6 not started in the demonstration record.
+- **Actual hours:** 0 recorded; estimated remaining effort: 16.5 hours, as shown in the objective view.
+
+All case data is hypothetical and educational. The workshop has not been represented as a real event. The date is a planning deadline, not evidence that the workshop is scheduled or will occur. See [the demonstration case study](docs/demo-case-study.md).
+
+## Functional validation
+
+The five HAB skills completed functional scenario tests. The tests covered objective definition, action-plan construction, routine allocation, risk analysis, and progress review.
+
+The approvals establish that the skill workflows were reviewed in hypothetical scenarios. They do **not** establish that every formula, rollup, relation, or end-to-end integration behavior has been exhaustively validated. See [validation and current limitations](docs/validation.md) and the [Notion integration audit](docs/notion-audit.md).
 
 ## Operating principles
 
@@ -44,14 +63,6 @@ A review may reveal that an earlier decision needs reconsideration. Changes to g
 - Preserve constraints such as budget and weekly capacity.
 - Present material changes and decision gates for user approval.
 - Do not modify Notion records without the required authorization.
-
-## Functional validation
-
-The five HAB skills completed functional scenario tests in the project workflow. The tests covered objective definition, action-plan construction, routine allocation, risk analysis, and progress review.
-
-Some validation scenarios were explicitly hypothetical and educational. For example, the community book-exchange fair and the introductory Excel workshop were simulated cases, not real events. Their figures must not be interpreted as actual execution data.
-
-**Integration status:** a final audit of live Notion records, database properties, relations, formulas, and end-to-end behavior is still required. Skill-level scenario approval is not equivalent to a complete production integration test.
 
 ## Technology
 
@@ -67,6 +78,8 @@ strategic-planner-ai/
 ├── README.md
 └── docs/
     ├── architecture.md
+    ├── demo-case-study.md
+    ├── notion-audit.md
     ├── skills.md
     └── validation.md
 ```
@@ -74,17 +87,14 @@ strategic-planner-ai/
 ## Documentation
 
 - [Architecture](docs/architecture.md)
+- [Demonstration case study](docs/demo-case-study.md)
 - [Five planning skills](docs/skills.md)
+- [Notion integration audit](docs/notion-audit.md)
 - [Validation and current limitations](docs/validation.md)
-- [Read-only Notion integration audit](docs/notion-audit.md)
 
-## Current limitations and next steps
+## Privacy and scope
 
-- Complete the read-only audit of live Notion database properties and relations.
-- Verify formulas, rollups, and status behavior against the actual workspace.
-- Run an end-to-end integration test using clearly labeled test data.
-- Capture and organize evidence required for the educational submission.
-- Update this README when the integration audit confirms the implemented behavior.
+This repository documents only the Strategic Planner AI demonstration. It does not provide access to the private Notion workspace. No private workspace credentials, personal records, or audiovisual automation project files belong here. Screenshots should be reviewed and redacted before publication.
 
 ## License
 
