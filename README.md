@@ -47,6 +47,15 @@ The DIO demonstration dataset is separate from the audiovisual automation projec
 
 All case data is hypothetical and educational. The workshop has not been represented as a real event. The date is a planning deadline, not evidence that the workshop is scheduled or will occur. See [the demonstration case study](docs/demo-case-study.md).
 
+## Evaluator access
+
+A dedicated Notion page organizes the DIO demonstration with five filtered linked views (objective, action plan, routine, obstacles, and tracking):
+
+- [DIO | Evaluator area — Strategic Planner AI](https://app.notion.com/p/43162ee4140c81288584eb9b8b4fd291)
+- [AI Skills library](https://app.notion.com/p/43062ee4140c80fe9220c4993996e516)
+
+**Access status:** these are workspace page links, not verified public URLs. The evaluator area and the skills library must be published by the workspace owner through Notion's Share → Publish flow before external evaluators can access them. Do not publish the main Strategic Planner AI parent page; it contains unfiltered databases that also hold audiovisual automation records. See [the Notion integration audit](docs/notion-audit.md).
+
 ## Functional validation
 
 The five HAB skills completed functional scenario tests. The tests covered objective definition, action-plan construction, routine allocation, risk analysis, and progress review.
