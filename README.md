@@ -49,12 +49,12 @@ All case data is hypothetical and educational. The workshop has not been represe
 
 ## Evaluator access
 
-A dedicated Notion page organizes the DIO demonstration with five filtered linked views (objective, action plan, routine, obstacles, and tracking):
+The DIO demonstration is published through two dedicated Notion pages. The links below are the public Notion Site URLs supplied after publication:
 
-- [DIO | Evaluator area — Strategic Planner AI](https://app.notion.com/p/43162ee4140c81288584eb9b8b4fd291)
-- [AI Skills library](https://app.notion.com/p/43062ee4140c80fe9220c4993996e516)
+- [DIO | Evaluator area — Strategic Planner AI](https://scented-beauty-6ec.notion.site/DIO-rea-de-avalia-o-Strategic-Planner-AI-43162ee4140c81288584eb9b8b4fd291?source=copy_link)
+- [AI Skills library](https://scented-beauty-6ec.notion.site/Habilidades-de-IA-43062ee4140c80fe9220c4993996e516?source=copy_link)
 
-**Access status:** these are workspace page links, not verified public URLs. The evaluator area and the skills library must be published by the workspace owner through Notion's Share → Publish flow before external evaluators can access them. Do not publish the main Strategic Planner AI parent page; it contains unfiltered databases that also hold audiovisual automation records. See [the Notion integration audit](docs/notion-audit.md).
+The Notion connector can read both pages, and the supplied URLs use the Notion Sites domain. However, automated external access could not be independently confirmed in this check; test both links in a private/incognito browser window while logged out. Do not publish the main Strategic Planner AI parent page; it contains unfiltered databases that also hold audiovisual automation records. See [the Notion integration audit](docs/notion-audit.md).
 
 ## Functional validation
 
