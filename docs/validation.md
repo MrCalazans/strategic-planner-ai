@@ -80,3 +80,10 @@ DEMO-T01 is marked Concluído only as a simulated state in the educational scena
 ## Evidence policy
 
 Screenshots and records should show the actual application state. Do not fabricate screenshots, present hypothetical results as real execution, or claim a database was updated unless the update is confirmed. Redact personal information and private workspace details before publishing screenshots.
+
+
+## Additional database-behavior test evidence (CT-01 to CT-06)
+
+A separate consolidated report records six test groups: CT-01 hour propagation, CT-02 status and completion indicators, CT-03 positive performance, CT-04 effort overrun, CT-05 seven deadline conditions, and CT-06 restored-state verification. The source archive contains 41 screenshots distributed across those groups. This series is distinct from the five HAB skill scenario tests and must not be conflated with them.
+
+The report records restoration of the tested task statuses, actual hours, indicators, and objective deadline after the scenarios. This is a statement from the historical report, not a fresh verification of the live Notion state. See [the CT-01 to CT-06 evidence report](functional-test-evidence.md).
